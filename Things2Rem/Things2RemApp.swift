@@ -11,7 +11,7 @@ import SwiftUI
 struct Things2RemApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
         }
     }
 }

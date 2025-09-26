@@ -6,13 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		95E1AB622E86EFFA00EBB533 /* Html in Resources */ = {isa = PBXBuildFile; fileRef = 95E1AB612E86EFFA00EBB533 /* Html */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		95E1AB262E86DDD000EBB533 /* Things2Rem.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Things2Rem.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		95E1AB612E86EFFA00EBB533 /* Html */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Html; path = Things2Rem/Html; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		95E1AB632E86F00900EBB533 /* Exceptions for "Things2Rem" folder in "Things2Rem" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Html/index.html,
+			);
+			target = 95E1AB252E86DDD000EBB533 /* Things2Rem */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		95E1AB282E86DDD000EBB533 /* Things2Rem */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				95E1AB632E86F00900EBB533 /* Exceptions for "Things2Rem" folder in "Things2Rem" target */,
+			);
 			path = Things2Rem;
 			sourceTree = "<group>";
 		};
@@ -32,6 +50,7 @@
 		95E1AB1D2E86DDD000EBB533 = {
 			isa = PBXGroup;
 			children = (
+				95E1AB612E86EFFA00EBB533 /* Html */,
 				95E1AB282E86DDD000EBB533 /* Things2Rem */,
 				95E1AB272E86DDD000EBB533 /* Products */,
 			);
@@ -109,6 +128,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				95E1AB622E86EFFA00EBB533 /* Html in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
