@@ -18,11 +18,11 @@ import Foundation
 extension Bundle {
     func loadHtml(_ file: String) -> String {
         guard let url = self.url(forResource: file, withExtension: nil, subdirectory: "Html") else {
-            fatalError("Failed to locate \(file) in bundle.")
+            return "Failed to locate \(file) in bundle."
         }
 
         guard let data = try? Data(contentsOf: url) else {
-            fatalError("Failed to load \(file) from bundle.")
+            return "Failed to load \(file) from bundle."
         }
 
         return String(data: data, encoding: .utf8) ?? "Fail to load"

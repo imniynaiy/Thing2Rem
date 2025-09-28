@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		95E1AB622E86EFFA00EBB533 /* Html in Resources */ = {isa = PBXBuildFile; fileRef = 95E1AB612E86EFFA00EBB533 /* Html */; };
+		958B95B22E8950E600CED664 /* Html in Resources */ = {isa = PBXBuildFile; fileRef = 95E1AB612E86EFFA00EBB533 /* Html */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -16,10 +16,20 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		95E1AB632E86F00900EBB533 /* Exceptions for "Things2Rem" folder in "Things2Rem" target */ = {
+		958B95B12E8950DD00CED664 /* Exceptions for "Things2Rem" folder in "Things2Rem" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				Assets.xcassets,
 				Html/index.html,
+				"Html/习得性乐观ABCDE.html",
+				"Html/幸福心理学.html",
+				"Html/情绪调节.html",
+				"Html/积极的情感关系.html",
+				Icon/logo.svg,
+				"Markdown/习得性乐观ABCDE.md",
+				"Markdown/幸福心理学.md",
+				"Markdown/情绪调节.md",
+				"Markdown/积极的情感关系.md",
 			);
 			target = 95E1AB252E86DDD000EBB533 /* Things2Rem */;
 		};
@@ -29,7 +39,7 @@
 		95E1AB282E86DDD000EBB533 /* Things2Rem */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				95E1AB632E86F00900EBB533 /* Exceptions for "Things2Rem" folder in "Things2Rem" target */,
+				958B95B12E8950DD00CED664 /* Exceptions for "Things2Rem" folder in "Things2Rem" target */,
 			);
 			path = Things2Rem;
 			sourceTree = "<group>";
@@ -73,7 +83,7 @@
 			buildPhases = (
 				95E1AB222E86DDD000EBB533 /* Sources */,
 				95E1AB232E86DDD000EBB533 /* Frameworks */,
-				95E1AB242E86DDD000EBB533 /* Resources */,
+				958B95B02E8950DD00CED664 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -124,11 +134,11 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		95E1AB242E86DDD000EBB533 /* Resources */ = {
+		958B95B02E8950DD00CED664 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				95E1AB622E86EFFA00EBB533 /* Html in Resources */,
+				958B95B22E8950E600CED664 /* Html in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -269,8 +279,9 @@
 		95E1AB322E86DDD100EBB533 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = Logo;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Q7QG23C3U5;
@@ -301,8 +312,9 @@
 		95E1AB332E86DDD100EBB533 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = Logo;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Q7QG23C3U5;

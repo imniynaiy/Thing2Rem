@@ -11,20 +11,20 @@ import WebKit
 
 struct WebPageView: View {
     @State private var page = WebPage()
-    
-    var body: some View {
+    let htmlFileName: String  // parameter for the HTML file
         
-        NavigationStack {
-            WebView(page)
-                .navigationTitle(page.title)
-                .onAppear{
-                    let pageHtml = Bundle.main.loadHtml("index.html")
-                    page.load(html: pageHtml, baseURL: URL(string: "about:blank")!)
-                }
+        var body: some View {
+            NavigationStack {
+                WebView(page)
+                    .navigationTitle(page.title)
+                    .onAppear {
+                        let pageHtml = Bundle.main.loadHtml(htmlFileName)
+                        page.load(html: pageHtml, baseURL: URL(string: "about:blank")!)
+                    }
+            }
         }
-    }
 }
 
 #Preview {
-    WebPageView()
+    WebPageView(htmlFileName: "index.html")
 }
